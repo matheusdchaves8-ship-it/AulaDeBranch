@@ -1,0 +1,1 @@
+Nesta aula aprendemos como criar uma branch e utilizar as ramificações.
